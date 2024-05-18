@@ -2,6 +2,10 @@
 
 https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23
 
+### Gitの命名規則
+
+https://qiita.com/Hashimoto-Noriaki/items/5d990e21351b331d2aa1
+
 ### 新規作成、git initの取り消し
 
 https://zenn.dev/norihashimo/articles/8692561d7ee550
@@ -16,7 +20,20 @@ https://zenn.dev/norihashimo/articles/3052023f8bcdac
 
 https://zenn.dev/norihashimo/articles/048ff9c0e4f111
 
+### gitpush origin HEAD
 
+https://zenn.dev/norihashimo/articles/2ef4245166ebb1
+
+### Gitの変更を取り消す( git statusした時の modifiedの取り消し方など)
+
+https://zenn.dev/norihashimo/articles/8afc81ff48451c
+
+### git checkout -b と git checkout -B の違い
+https://zenn.dev/norihashimo/articles/ec2f18ba856729
+
+### 最低限知るべきgit操作
+
+https://qiita.com/Hashimoto-Noriaki/items/b38aa0d0ea622f75e672
 
 
 
