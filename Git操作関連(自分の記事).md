@@ -6,7 +6,9 @@ https://qiita.com/Hashimoto-Noriaki/items/6e183f738289cf288b23
 
 https://qiita.com/Hashimoto-Noriaki/items/5d990e21351b331d2aa1
 
-### コミット取り消し(他の方の記事)
+### git addとコミット取り消し(他の方の記事)
+
+https://qiita.com/yukure/items/89562e5eb1d03995dc5b
 
 https://qiita.com/shuntaro_tamura/items/06281261d893acf049ed
 
