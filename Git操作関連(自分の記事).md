@@ -42,6 +42,9 @@ https://zenn.dev/norihashimo/articles/8afc81ff48451c
 ### git checkout -b と git checkout -B の違い
 https://zenn.dev/norihashimo/articles/ec2f18ba856729
 
+### コミットメッセージ変更
+https://qiita.com/kenose0328/items/185f7e8634d816c85a84
+
 ### 最低限知るべきgit操作
 
 https://qiita.com/Hashimoto-Noriaki/items/b38aa0d0ea622f75e672
